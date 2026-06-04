@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    overflow-x: hidden;
+}
+
+/* corazones flotando */
+.heart {
+    position: fixed;
+    top: -10px;
+    color: rgba(255,255,255,0.6);
+    animation: fall linear infinite;
+    font-size: 18px;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px;
+}
+
+h1 {
+    margin-top: 30px;
+    color: white;
+    text-align: center;
+    animation: fadeIn 2s ease;
+}
+
+p.subtitle {
+    color: white;
+    text-align: center;
+    margin-bottom: 25px;
+    animation: fadeIn 2.5s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-10px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.btn {
+    background: white;
+    border: none;
+    padding: 16px;
+    margin: 10px 0;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 18px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.btn:hover {
+    transform: scale(1.03);
+}
+
+.note {
+    display: none;
+    background: rgba(255,255,255,0.95);
+    padding: 16px;
+    border-radius: 18px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    max-width: 500px;
+    animation: fadeIn 0.5s ease;
+}
+
+.closeBtn {
+    background: #ff6b81;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Para ti ❤️</h1>
+<p class="subtitle">Un pequeño rincón donde siempre vas a estar acompañada</p>
+
+<div class="container">
+
+    <button class="btn" onclick="toggle('n1')">💖 Ábreme cuando me eches de menos</button>
+    <div id="n1" class="note">
+        Si me echas de menos, yo también te echo de menos. Ojalá pudiera abrazarte ahora mismo, pero mientras tanto quiero que recuerdes que siempre estás en mi pensamiento.
+    </div>
+
+    <button class="btn" onclick="toggle('n2')">💖 Ábreme cuando necesites una sonrisa</button>
+    <div id="n2" class="note">
+        Tu sonrisa es de las cosas más bonitas que existen. No te canses nunca de sonreír, porque es una de las cosas mas bonitas que hay en ti.
+    </div>
+
+    <button class="btn" onclick="toggle('n3')">💖 Ábreme cuando no puedas dormir</button>
+    <div id="n3" class="note">
+        Si te cuesta dormir, quiero que recuerdes que no estás sola. Respira, porque cada cosa que haces, la haces con las mejores intenciones posibles y claro que puedes con todo porque eres una mujer super valiente y lluchadora y voy a estar ahi siempre para apoyarte en todo.
+    </div>
+
+    <button class="btn" onclick="toggle('n4')">❤️ Ábreme cuando dudes de ti</button>
+    <div id="n4" class="note">
+        Eres increíble tal y como eres. No necesitas cambiar nada para ser especial, porque tú ya eres la persona más especial y unica que el mundo pueda tener.
+    </div>
+
+    <button class="btn" onclick="toggle('n5')">🎂 Ábreme cuando sea tu cumpleaños</button>
+    <div id="n5" class="note">
+        Hoy es tu día, pero para mí lo especial es cada día que formas parte de mi vida. Feliz cumpleaños ❤️
+    </div>
+
+    <button class="btn" onclick="toggle('n6')">💖 Ábreme cuando necesites un abrazo</button>
+    <div id="n6" class="note">
+        Que sepas que yo también tengo muchas ganas de abrazarte y poder estar contigo piel con piel notando que estáss a mi lado, pero el día en el que te vea no me voy a soltar jamas. ❤️
+    </div>
+
+      <button class="btn" onclick="toggle('n6')">💖 Ábreme cuando no sepas que decir</button>
+    <div id="n6" class="note">
+        Tranquila mi amor, no hace falta que expreses todo de seguida, no todo tiene que ir con prisas, si la gente tiene prisa que se espere, pero tu tomate el tiempo que necesites para poder expresarte 
+    </div>
+
+        <button class="btn" onclick="toggle('n6')">💖 Ábreme cuando no sepas que decir</button>
+    <div id="n6" class="note">
+        Tranquila mi amor, no hace falta que expreses todo de seguida, no todo tiene que ir con prisas, si la gente tiene prisa que se espere, pero tu tomate el tiempo que necesites para poder expresarte 
+    </div>
+
+        <button class="btn" onclick="toggle('n6')">💖 Ábreme cuando estes contenta</button>
+    <div id="n6" class="note">
+        Estoy super feliz de que estes contenta ya que se que tus logros al final los acabas consiguiendo y que jamas te rindes ante algo, te quiero mi amor. 
+    </div>
+
+        <button class="btn" onclick="toggle('n6')">💖 Ábreme cuando todo pese</button>
+    <div id="n6" class="note">
+        Respira hondo amor, tomate tu tiempo y nunca dejes de ser como eres, se que eres luchadora y que te gusta tomar las decisiones por tu cuenta, pero siempre vas a tener mi mano para poder avanzar, porque jamas voy a dejarte sola. 
+    </div>
+
+        <button class="btn" onclick="toggle('n6')">💖 Ábreme cuando hayas cumplido algun proposito</button>
+    <div id="n6" class="note">
+        Lo ves mi amor, todo al fonal lo consigues y estoy super orgulloso de ti por cada cosa de la que haces y todo el esfuerzo que llegas a poner para luchar por ello, de verdad que orgulloso estoy de ti mi amor. 
+    </div>
+  <button class="btn" onclick="toggle('n18')">💖 Ábreme cuando estés en silencio contigo misma</button>
+<div id="n18" class="note">
+    El silencio también es parte de crecer. No siempre tienes que estar bien ni ser productiva. Estar contigo ya es suficiente.
+</div>
+
+          <button class="btn" onclick="toggle('n6')">💖 Ábreme cuando hayas terminado de abrir todo</button>
+    <div id="n6" class="note">
+        Espero que te haya gustado mi amor y ojala haya servido aunque sea un poquito, quiero recordarte que te voy a querer hasta el fin de mis días y que jamas voy a dejar de pensar en el mujeron que eres, te quieroooo mi amooor. 
+    </div>
+
+    <button class="closeBtn" onclick="closeAll()">Cerrar todo 💕</button>
+
+</div>
+
+<script>
+
+// corazones animados
+for(let i=0;i<25;i++){
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤";
+    heart.style.left = Math.random()*100 + "vw";
+    heart.style.animationDuration = (3+Math.random()*5) + "s";
+    heart.style.fontSize = (12+Math.random()*20) + "px";
+    document.body.appendChild(heart);
+}
+
+function toggle(id) {
+    var el = document.getElementById(id);
+    el.style.display = (el.style.display === "block") ? "none" : "block";
+}
+
+function closeAll(){
+    for(let i=1;i<=6;i++){
+        document.getElementById("n"+i).style.display = "none";
+    }
+}
+
+</script>
+
+</body>
+</html>
